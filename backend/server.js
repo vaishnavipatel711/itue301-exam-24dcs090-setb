@@ -6,6 +6,11 @@ const connectDB = require('./config/db');
 const requestLogger = require('./middleware/requestLogger');
 const notFound = require('./middleware/notFound');
 const errorHandler = require('./middleware/errorHandler');
+const authRoutes = require('./routes/authRoutes');
+const doctorRoutes = require('./routes/doctorRoutes');
+const appointmentRoutes = require('./routes/appointmentRoutes');
+
+require('./listeners/reminderListener'); // register the event listener once at startup
 
 const app = express();
 
@@ -18,7 +23,9 @@ app.use(express.json());  // parse JSON request bodies
 app.get('/api/v1/health', (req, res) => {
   res.json({ success: true, message: 'MediSlot API is running' });
 });
-// (auth, doctors and appointments routes will be added in the next steps)
+app.use('/api/v1/auth', authRoutes);
+app.use('/api/v1/doctors', doctorRoutes);
+app.use('/api/v1/appointments', appointmentRoutes);
 
 // ---- Must be LAST ----
 app.use(notFound);
