@@ -1,0 +1,21 @@
+body { margin: 0; font-family: Arial, sans-serif; background: #f3f4f6; color: #111827; }
+.navbar { display: flex; align-items: center; gap: 16px; padding: 12px 24px; background: #1e3a8a; }
+.navbar a { color: white; text-decoration: none; }
+.brand { color: white; font-weight: bold; margin-right: 16px; }
+.logout { margin-left: auto; }
+.page { padding: 24px; }
+.narrow { max-width: 420px; margin: 0 auto; }
+.form { display: flex; flex-direction: column; gap: 10px; }
+input, select, button { padding: 8px; font-size: 14px; }
+button { cursor: pointer; }
+.link-btn { background: none; border: none; color: #2563eb; text-decoration: underline; padding: 0; }
+.fee { font-weight: bold; font-size: 18px; }
+.message { color: #b91c1c; }
+.message.ok { color: #15803d; }
+.filters { display: flex; gap: 12px; margin-bottom: 16px; }
+.card-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; }
+.card { background: white; border-radius: 8px; padding: 16px; box-shadow: 0 1px 4px rgba(0,0,0,0.15); }
+.card p { margin: 6px 0; }
+.card-top { display: flex; justify-content: space-between; align-items: center; }
+.pill { color: white; padding: 2px 10px; border-radius: 999px; font-size: 12px; }
+.video-tag { background: #7c3aed; color: white; font-size: 11px; padding: 1px 6px; border-radius: 4px; margin-left: 8px; }
